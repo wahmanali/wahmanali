@@ -65,7 +65,7 @@ Every lab follows the same loop:
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3><a href="https://github.com/wahmanali/keylogger-detection-study">Keylogger Detection Study</a></h3>
+      <h3><a href="https://github.com/wahmanali/keylogger-detection-study">Key-loger</a></h3>
       <p>Educational Python keylogger built and tested only in an isolated lab, to understand how keystroke-capture malware works and how defenders detect and prevent it.</p>
       <img src="https://img.shields.io/badge/Python-0a1628?style=flat-square&logo=python&logoColor=00d4ff" />
       <img src="https://img.shields.io/badge/Malware%20Analysis-0a1628?style=flat-square&logo=virustotal&logoColor=00d4ff" />
