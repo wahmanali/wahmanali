@@ -1,7 +1,5 @@
 <!-- ============ HEADER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a1628,50:1f6feb,100:00d4ff&height=220&section=header&text=Ali%20Wahman&fontSize=64&fontColor=ffffff&fontAlignY=36&animation=fadeIn&desc=IT%20Security%20Engineering%20Student%20%7C%20SOC%20%26%20Blue%20Team&descSize=18&descAlignY=58&descAlign=50" width="100%" alt="Ali Wahman" />
-</p>
+
 
 <p align="center">
   <a href="https://github.com/wahmanali">
@@ -140,10 +138,7 @@ Every lab follows the same loop:
 <!-- ============ GITHUB STATS ============ -->
 ## GitHub Activity
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=wahmanali&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0a1628&title_color=00d4ff&icon_color=1f6feb&text_color=c9d1d9&ring_color=00d4ff" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wahmanali&layout=compact&hide_border=true&bg_color=0a1628&title_color=00d4ff&text_color=c9d1d9" alt="Top languages" />
-</p>
+
 
 <p align="center">
   <picture>
